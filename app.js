@@ -1,4 +1,4 @@
-const apiKey = '2249ea87fd7418b9d7f5b068536a8ff4'; 
+const apiKey = 'yourapikey'; 
 const searchBtn = document.getElementById('searchBtn');
 const cityInput = document.getElementById('cityInput');
 const weatherResult = document.getElementById('weatherResult');
