@@ -1,25 +1,118 @@
 body 
 {
-    font-family: Arial, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container 
+{
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
     text-align: center;
-    margin-top: 50px;
+    width: 350px;
+    max-width: 90%;
+}
+
+.container h1 
+{
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #333;
 }
 
 input 
 {
-    padding: 8px;
+    padding: 10px;
     width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+input:focus 
+{
+    border-color: #4CAF50;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
 }
 
 button 
 {
-    padding: 8px 12px;
+    padding: 10px 15px;
     margin-left: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
     cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
 }
 
-#weatherResult
+button:hover 
 {
-    margin-top: 20px;
+    background-color: #45a049;
+    transform: translateY(-2px);
+}
+
+#weatherResult 
+{
+    margin-top: 25px;
     font-size: 18px;
+    color: #555;
+    transition: all 0.3s;
+}
+
+#weatherResult h2 
+{
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 22px;
+}
+
+#weatherResult p 
+{
+    margin: 5px 0;
+}
+
+#weatherResult img 
+{
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 400px) 
+{
+    input 
+    {
+        width: 150px;
+        font-size: 14px;
+    }
+
+    button 
+    {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    #weatherResult h2 
+    {
+        font-size: 20px;
+    }
+
+    #weatherResult img 
+    {
+        width: 80px;
+        height: 80px;
+    }
 }
